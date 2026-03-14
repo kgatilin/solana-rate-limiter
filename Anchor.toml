@@ -8,6 +8,9 @@ skip-lint = false
 [programs.localnet]
 solana_rate_limiter = "CyQP7jYmQvVBr3qRMWfyP9wVa1y6eWVGXHrzPf1E8yTZ"
 
+[programs.devnet]
+solana_rate_limiter = "CyQP7jYmQvVBr3qRMWfyP9wVa1y6eWVGXHrzPf1E8yTZ"
+
 [registry]
 url = "https://api.apr.dev"
 
